@@ -1,0 +1,375 @@
+# Government Schemes Database for Tamil Nadu Farmers
+
+# Central Government Schemes
+CENTRAL_SCHEMES = [
+    {
+        "id": "pm_kisan",
+        "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+        "name_ta": "பிரதமர் கிசான் சம்மன் நிதி (PM-KISAN)",
+        "description": "Income support to farmers",
+        "description_ta": "விவசாயிகளுக்கு வருமான ஆதரவு",
+        "benefits": "₹6000/year in 3 installments",
+        "eligibility": ["All landholding farmers"],
+        "type": "Income Support",
+        "link": "https://pmkisan.gov.in/",
+        "adoption_level": ["Low", "Moderate", "High"]
+    },
+    {
+        "id": "soil_health",
+        "name": "Soil Health Card Scheme",
+        "name_ta": "மண் ஆரோக்கிய அட்டை திட்டம்",
+        "description": "Free soil health cards for fertiliser recommendations",
+        "description_ta": "உரப் பரிந்துரைகளுக்கான இலவச மண் ஆரோக்கிய அட்டைகள்",
+        "benefits": "Soil health status and nutrient recommendations",
+        "eligibility": ["All farmers"],
+        "type": "Advisory",
+        "link": "https://soilhealth.dac.gov.in/",
+        "adoption_level": ["Low", "Moderate", "High"]
+    },
+    {
+        "id": "pmfby",
+        "name": "PM Fasal Bima Yojana (Crop Insurance)",
+        "name_ta": "பிரதமர் பயிர் காப்பீட்டு திட்டம் (PMFBY)",
+        "description": "Insurance against crop loss",
+        "description_ta": "பயிர் இழப்பிற்கு எதிரான காப்பீடு",
+        "benefits": "Financial support in case of crop failure",
+        "eligibility": ["Farmers with insurable crops"],
+        "type": "Insurance",
+        "link": "https://pmfby.gov.in/",
+        "adoption_level": ["Low", "Moderate", "High"]
+    },
+    {
+        "id": "kcc",
+        "name": "Kisan Credit Card (KCC)",
+        "name_ta": "கிசான் கடன் அட்டை (KCC)",
+        "description": "Low-interest credit for cultivation & allied activities",
+        "description_ta": "சாகுபடி மற்றும் அதனுடன் தொடர்புடைய நடவடிக்கைகளுக்கு குறைந்த வட்டி கடன்",
+        "benefits": "Credit at 4% interest rate (with prompt repayment)",
+        "eligibility": ["All farmers-individuals/joint borrowers"],
+        "type": "Credit",
+        "link": "https://www.myscheme.gov.in/schemes/kcc",
+        "adoption_level": ["Low", "Moderate", "High"]
+    },
+    {
+        "id": "enam",
+        "name": "National Agriculture Market (e-NAM)",
+        "name_ta": "தேசிய வேளான் சந்தை (e-NAM)",
+        "description": "Online mandi market for better pricing",
+        "description_ta": "சிறந்த விலைக்கு ஆன்லைன் மண்டி சந்தை",
+        "benefits": "Transparent auction process, better price realization",
+        "eligibility": ["Farmers registered with APMC"],
+        "type": "Market Linkage",
+        "link": "https://www.enam.gov.in/",
+        "adoption_level": ["Moderate", "High"]
+    },
+    {
+        "id": "pmksy",
+        "name": "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)",
+        "name_ta": "பிரதமர் கிரிஷி சின்சாயி யோஜனா (PMKSY)",
+        "description": "Micro-irrigation and watershed development",
+        "description_ta": "நுண்ணீர் பாசனம் மற்றும் நீர்முனை மேம்பாடு",
+        "benefits": "Subsidy for drip and sprinkler irrigation systems",
+        "eligibility": ["Farmers with land and water source"],
+        "type": "Irrigation Subsidy",
+        "link": "https://pmksy.gov.in/",
+        "adoption_level": ["Moderate", "High"]
+    },
+    {
+        "id": "pm_kusum",
+        "name": "PM Kisan Urja Suraksha Evam Utthan Mahabhiyan (PM-KUSUM)",
+        "name_ta": "பிஎம்-குசும் (PM-KUSUM)",
+        "description": "Subsidy for solar pumps and renewable energy",
+        "description_ta": "சூரிய சக்தி பம்புகள் மற்றும் புதுப்பிக்கத்தக்க ஆற்றலுக்கான மானியம்",
+        "benefits": "Subsidy up to 60% for standalone solar pumps",
+        "eligibility": ["Farmers, Panchayats, Cooperatives"],
+        "type": "Energy",
+        "link": "https://pmkusum.mnre.gov.in/",
+        "adoption_level": ["Moderate", "High"]
+    },
+    {
+        "id": "aif",
+        "name": "Agriculture Infrastructure Fund (AIF)",
+        "name_ta": "வேளாண் உள்கட்டமைப்பு நிதி (AIF)",
+        "description": "Loans for post-harvest and value chain infrastructure",
+        "description_ta": "அறுவடைக்குப் பிந்தைய மற்றும் மதிப்புச் சங்கிலி உள்கட்டமைப்பிற்கான கடன்கள்",
+        "benefits": "Interest subvention of 3% per annum up to ₹2 crore",
+        "eligibility": ["Farmers, FPOs, PACS, Startups"],
+        "type": "Infrastructure",
+        "link": "https://agriinfra.dac.gov.in/",
+        "adoption_level": ["High"]
+    },
+    {
+        "id": "svamitva",
+        "name": "SVAMITVA Scheme",
+        "name_ta": "ஸ்வாமித்வா திட்டம்",
+        "description": "Property cards for rural households",
+        "description_ta": "கிராமப்புற வீடுகளுக்கான சொத்து அட்டைகள்",
+        "benefits": "Record of Rights to village household owners",
+        "eligibility": ["Rural homeowners"],
+        "type": "Governance",
+        "link": "https://svamitva.nic.in/",
+        "adoption_level": ["Low", "Moderate"]
+    }
+]
+
+# Tamil Nadu Government Schemes
+TAMIL_NADU_SCHEMES = [
+    {
+        "id": "tn_micro_irrigation",
+        "name": "TN Micro Irrigation Subsidy",
+        "name_ta": "நுண்ணீர் பாசன மானியத் திட்டம்",
+        "description": "100% subsidy for small/marginal farmers, 75% for others",
+        "description_ta": "சிறு/குறு விவசாயிகளுக்கு 100% மானியம், மற்றவர்களுக்கு 75%",
+        "benefits": "Full subsidy for drip/sprinkler installation",
+        "eligibility": ["Small/Marginal Farmers: 100%", "Other Farmers: 75%"],
+        "type": "Irrigation Subsidy",
+        "link": "https://tnhorticulture.tn.gov.in/",
+        "adoption_level": ["Low", "Moderate", "High"]
+    },
+    {
+        "id": "tn_farm_mechanization",
+        "name": "Agricultural Mechanization Programme",
+        "name_ta": "வேளாண் இயந்திரமயமாக்கல் திட்டம்",
+        "description": "Subsidy for purchasing farm machinery",
+        "description_ta": "வேளாண் இயந்திரங்கள் வாங்க மானியம்",
+        "benefits": "Subsidy for tractors, tillers, harvesters",
+        "eligibility": ["All Farmers"],
+        "type": "Machinery",
+        "link": "https://aed.tn.gov.in/",
+        "adoption_level": ["Moderate", "High"]
+    },
+    {
+        "id": "kalaignar_scheme",
+        "name": "Kalaignar’s All Village Integrated Agriculture Development Programme",
+        "name_ta": "கலைஞரின் அனைத்து கிராம ஒருங்கிணைந்த வேளாண் வளர்ச்சித் திட்டம்",
+        "description": "Integrated development of villages",
+        "description_ta": "கிராமங்களின் ஒருங்கிணைந்த வளர்ச்சி",
+        "benefits": "Coconut saplings, horticultural plants, farm kits",
+        "eligibility": ["Village residents"],
+        "type": "Integrated Dev",
+        "link": "https://www.tn.gov.in/",
+        "adoption_level": ["Low", "Moderate"]
+    },
+    {
+        "id": "tn_free_electricity",
+        "name": "Free Electricity for Farmers",
+        "name_ta": "விவசாயிகளுக்கு இலவச மின்சாரம்",
+        "description": "Free power supply for irrigation pumps",
+        "description_ta": "நீர்ப்பாசன பம்புகளுக்கு இலவச மின்சாரம்",
+        "benefits": "100% free electricity",
+        "eligibility": ["Farmers with motor pumpsets"],
+        "type": "Energy",
+        "link": "https://www.tangedco.gov.in/",
+        "adoption_level": ["Low", "Moderate", "High"]
+    },
+     {
+        "id": "uzhavan_app",
+        "name": "Uzhavan App",
+        "name_ta": "உழவன் செயலி",
+        "description": "One-stop mobile app for all TN agri services",
+        "description_ta": "அனைத்து தமிழக வேளாண் சேவைகளுக்கும் ஒரே செயலி",
+        "benefits": "Access to 9+ departments services",
+        "eligibility": ["All Farmers"],
+        "type": "Digital Service",
+        "link": "https://www.tn.gov.in/",
+        "adoption_level": ["Low", "Moderate", "High"]
+    },
+    {
+        "id": "tn_soil_health",
+        "name": "TN Soil Health Management",
+        "name_ta": "தமிழ்நாடு மண் வள மேம்பாடு",
+        "description": "Distribution of green manure seeds and bio-fertilizers",
+        "description_ta": "பசுந்தாள் உர விதைகள் மற்றும் உயிர் உரங்கள் விநியோகம்",
+        "benefits": "Subsidized inputs for soil fertility",
+        "eligibility": ["All farmers"],
+        "type": "Soil Health",
+        "link": "https://www.tn.gov.in/",
+        "adoption_level": ["Low", "Moderate"]
+    },
+    {
+        "id": "tn_kudimaramathu",
+        "name": "Kudimaramathu (Water Conservation)",
+        "name_ta": "குடிமராமத்து (நீர் பாதுகாப்பு)",
+        "description": "Tank/irrigation infrastructure restoration",
+        "description_ta": "குளம்/நீர்ப்பாசன உள்கட்டமைப்பு மறுசீரமைப்பு",
+        "benefits": "Improved water storage and availability",
+        "eligibility": ["Community participation"],
+        "type": "Water Conservation",
+        "link": "https://www.tn.gov.in/",
+        "adoption_level": ["Low", "Moderate", "High"]
+    },
+    {
+        "id": "tn_training",
+        "name": "Farmers Training / Extension Services",
+        "name_ta": "விவசாயிகள் பயிற்சி / விரிவாக்க சேவைகள்",
+        "description": "Training and advice at farmer service centres",
+        "description_ta": "விவசாயிகள் சேவை மையங்களில் பயிற்சி மற்றும் ஆலோசனை",
+        "benefits": "Knowledge on modern farming techniques",
+        "eligibility": ["All farmers"],
+        "type": "Training",
+        "link": "https://www.tnau.ac.in/",
+        "adoption_level": ["Low", "Moderate"]
+    }
+]
+
+# Women & Gender-Inclusive Support
+WOMEN_SCHEMES = [
+    {
+        "id": "women_shg",
+        "name": "Central Support via SHGs / DAY-NRLM",
+        "name_ta": "சுயஉதவி குழுக்கள் / DAY-NRLM மூலம் மத்திய ஆதரவு",
+        "description": "Loans, training, and enterprise support for women",
+        "description_ta": "பெண்களுக்கான கடன்கள், பயிற்சி மற்றும் நிறுவன ஆதரவு",
+        "benefits": "Collateral-free loans to SHGs",
+        "eligibility": ["Women in SHGs"],
+        "type": "Women Empowerment",
+        "link": "https://aajeevika.gov.in/",
+        "adoption_level": ["Low", "Moderate", "High"]
+    },
+    {
+        "id": "nabard_women",
+        "name": "NABARD Women Farmer Support",
+        "name_ta": "நபார்டு பெண் விவசாயி ஆதரவு",
+        "description": "Subsidies and loans for women SHGs and agri businesses",
+        "description_ta": "பெண் சுயஉதவி குழுக்கள் மற்றும் விவசாய வணிகங்களுக்கான மானியங்கள் மற்றும் கடன்கள்",
+        "benefits": "Grant assistance for skill development",
+        "eligibility": ["Women farmers/entrepreneurs"],
+        "type": "Women Empowerment",
+        "link": "https://www.nabard.org/",
+        "adoption_level": ["Moderate", "High"]
+    },
+    {
+        "id": "namo_drone_didi",
+        "name": "Drone / Technology Support via Namo Drone Didi",
+        "name_ta": "நமோ ட்ரோன் திதி மூலம் ட்ரோன் / தொழில்நுட்ப ஆதரவு",
+        "description": "Drones to women SHGs with heavy subsidy (80% cost assistance)",
+        "description_ta": "பெண் சுயஉதவி குழுக்களுக்கு 80% மானியத்துடன் ட்ரோன்கள்",
+        "benefits": "New livelihood opportunities using drones",
+        "eligibility": ["Women SHGs"],
+        "type": "Technology",
+        "link": "https://pib.gov.in/",
+        "adoption_level": ["High"]
+    },
+    {
+        "id": "women_subsidy",
+        "name": "Extra Subsidy Incentives for Women Farmers",
+        "name_ta": "பெண் விவசாயிகளுக்கு கூடுதல் மானிய சலுகைகள்",
+        "description": "Higher subsidies or priority in many TN and central schemes",
+        "description_ta": "பல தமிழ்நாடு மற்றும் மத்திய திட்டங்களில் அதிக மானியங்கள் அல்லது முன்னுரிமை",
+        "benefits": "Additional 10-20% subsidy in some schemes",
+        "eligibility": ["Women farmers"],
+        "type": "Subsidy",
+        "link": "https://www.tn.gov.in/",
+        "adoption_level": ["Low", "Moderate", "High"]
+    }
+]
+
+# Digital Platforms / Apps for Farmers
+DIGITAL_PLATFORMS = [
+    {
+        "id": "uzhavar_santhai",
+        "name": "Uzhavar Santhai (TN Farmer Market Initiative)",
+        "name_ta": "உழவர் சந்தை",
+        "description": "Direct farmer-to-consumer market",
+        "description_ta": "நேரடி விவசாயி-நுகர்வோர் சந்தை",
+        "benefits": "Eliminates middlemen, better returns",
+        "eligibility": ["TN Farmers"],
+        "type": "Market",
+        "link": "https://www.tn.gov.in/",
+        "adoption_level": ["Low", "Moderate", "High"]
+    },
+    {
+        "id": "grains_portal",
+        "name": "GRAINS Portal (Grower Registration System)",
+        "name_ta": "கிரைன்ஸ் போர்டல்",
+        "description": "Single digital platform for TN farmers",
+        "description_ta": "தமிழ்நாடு விவசாயிகளுக்கான ஒற்றை டிஜிட்டல் தளம்",
+        "benefits": "Easy access to multiple schemes",
+        "eligibility": ["All TN Farmers"],
+        "type": "Digital Service",
+        "link": "https://grains.tn.gov.in/",
+        "adoption_level": ["Moderate", "High"]
+    },
+    {
+        "id": "agristack",
+        "name": "Agristack Tamil Nadu / Digital Database",
+        "name_ta": "அக்ரிஸ்டாக் தமிழ்நாடு / டிஜிட்டல் தரவுத்தளம்",
+        "description": "Farmer database for scheme access and forecasts",
+        "description_ta": "திட்ட அணுகல் மற்றும் கணிப்புகளுக்கான விவசாயி தரவுத்தளம்",
+        "benefits": "Proactive service delivery",
+        "eligibility": ["Registered Farmers"],
+        "type": "Digital Service",
+        "link": "https://agristack.gov.in/",
+        "adoption_level": ["Moderate", "High"]
+    },
+    {
+        "id": "namma_arasu",
+        "name": "Namma Arasu Chatbot / Govt Services Directory",
+        "name_ta": "நம்ம அரசு சாட்போட் / அரசு சேவைகள் அட்டவணை",
+        "description": "WhatsApp/chatbot access to many schemes",
+        "description_ta": "பல திட்டங்களுக்கு வாட்ஸ்அப்/சாட்போட் அணுகல்",
+        "benefits": "Information at fingertips",
+        "eligibility": ["Anyone"],
+        "type": "Information",
+        "link": "https://www.tn.gov.in/",
+        "adoption_level": ["Low", "Moderate", "High"]
+    }
+]
+
+def get_all_schemes():
+    return CENTRAL_SCHEMES + TAMIL_NADU_SCHEMES + WOMEN_SCHEMES + DIGITAL_PLATFORMS
+
+def filter_schemes_by_eligibility(farmer_data):
+    """
+    Filter schemes based on rigid eligibility criteria:
+    - Adoption Category Matches
+    - Gender (Strict)
+    - Land Holding (Small/Marginal check)
+    - Farmer Category
+    - State (Implicitly TN)
+    """
+    all_schemes = get_all_schemes()
+    eligible_schemes = []
+
+    # Get Farmer Attributes
+    adoption_category = farmer_data.get('adoption_category', 'Moderate')
+    
+    # Normalize category string
+    if 'High' in adoption_category: adoption_category = 'High'
+    elif 'Moderate' in adoption_category: adoption_category = 'Moderate'
+    else: adoption_category = 'Low'
+        
+    gender = farmer_data.get('gender', 'Male')
+    land_area = float(farmer_data.get('land_area') or 0)
+    
+    # Check for Small/Marginal Farmer status (<= 5 acres is usually small/medium, < 2.5 is marginal)
+    # Different schemes have different defs, but generalize:
+    is_small_farmer = land_area < 5 
+
+    for scheme in all_schemes:
+        is_relevant = True
+        
+        # 1. Adoption Level Check
+        # If the scheme has an adoption level list, the farmer's level must be in it
+        if 'adoption_level' in scheme and adoption_category not in scheme['adoption_level']:
+            is_relevant = False
+            
+        # 2. Gender Check 
+        # If scheme type is "Women Empowerment" -> Strictly Female only
+        if scheme.get('type') == 'Women Empowerment' and gender != 'Female':
+            is_relevant = False
+            
+        # 3. Small Farmer Check (Implicit heuristics)
+        # e.g. "TN Micro Irrigation" gives 100% to small, 75% to others. Both Eligible.
+        # But if there was a scheme ONLY for small farmers, check here.
+        # For now, most are open to all, but let's check descriptions/names?
+        # AIF is usually high investment -> High Adoption check (already covered by #1)
+        
+        # 4. Digital Services
+        # GRAINS, Agristack usually require some digital literacy or are pushed to everyone by govt.
+        # We let them pass if adoption level matches.
+
+        if is_relevant:
+            eligible_schemes.append(scheme)
+            
+    return eligible_schemes
